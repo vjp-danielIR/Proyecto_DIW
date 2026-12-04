@@ -1,18 +1,17 @@
-
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pokédex Oscura | Tienda Pokémon</title>
 
-  
+
     <link rel="stylesheet" href="estilos/style.css">
 </head>
 
 <body>
 
-    <!-- CABECERA -->
     <header class="cabecera">
         <a href="index.html" class="logo">Pokédex Oscura</a>
 
@@ -29,7 +28,6 @@
 
     <main>
 
-        <!-- BANNER PRINCIPAL -->
         <section class="banner">
             <div class="banner-texto">
                 <p class="subtitulo">BIENVENIDO A POKÉDEX OSCURA</p>
@@ -44,11 +42,11 @@
             </div>
 
             <div class="banner-imagen">
-                <img src="img/banner.png" alt="Ilustración de temática Pokémon oscura">
+                <img src="" alt="Ilustración de temática Pokémon oscura">
             </div>
         </section>
 
-        <!-- CATEGORÍAS -->
+  
         <section id="categorias" class="seccion">
             <h2>Explora por categorías</h2>
             <p class="descripcion">
@@ -58,7 +56,7 @@
             <div class="categorias">
 
                 <a href="categoria-fantasma.html" class="categoria fantasma">
-                    <img src="img/categorias/fantasma.png" alt="Categoría Fantasma">
+                    <img src="" alt="Categoría Fantasma">
                     <h3>Fantasma</h3>
                     <p>Misterio y oscuridad</p>
                 </a>
@@ -70,7 +68,7 @@
                 </a>
 
                 <a href="categoria-hada.html" class="categoria hada">
-                    <img src="img/categorias/hada.png" alt="Categoría Hada">
+                    <img src="" alt="Categoría Hada">
                     <h3>Hada</h3>
                     <p>Magia y fantasía</p>
                 </a>
@@ -78,7 +76,8 @@
             </div>
         </section>
 
-        <!-- PRODUCTOS -->
+
+
         <section id="productos" class="seccion">
             <h2>Productos destacados</h2>
             <p class="descripcion">
@@ -86,17 +85,13 @@
             </p>
 
             <div class="buscador">
-                <input
-                    type="text"
-                    id="buscador-productos"
-                    placeholder="Buscar productos..."
-                >
+                <input type="text" id="buscador-productos" placeholder="Buscar productos...">
             </div>
 
             <div class="productos" id="lista-productos">
 
                 <article class="producto" data-nombre="Figura Gengar">
-                    <img src="img/productos/gengar.png" alt="Figura de Gengar">
+                    <img src="" alt="Figura de Gengar">
                     <div class="producto-info">
                         <span class="etiqueta fantasma-texto">Fantasma</span>
                         <h3>Figura Gengar</h3>
@@ -107,43 +102,41 @@
                     </div>
                 </article>
 
-                <article class="producto" data-nombre="Carta Umbreon">
-                    <img src="img/productos/umbreon.png" alt="Carta de Umbreon">
+                <article class="producto" >
+                    <img src=>
                     <div class="producto-info">
                         <span class="etiqueta siniestro-texto">Siniestro</span>
                         <h3>Carta Umbreon</h3>
                         <p class="precio">12,50 €</p>
-                        <button class="boton-comprar" data-id="2">
+                        <button class="boton-comprar" >
                             Añadir al carrito
                         </button>
                     </div>
                 </article>
 
-                <article class="producto" data-nombre="Peluche Sylveon">
-                    <img src="img/productos/sylveon.png" alt="Peluche de Sylveon">
+                <article class="producto">
+                    <img src="" alt="">
                     <div class="producto-info">
                         <span class="etiqueta hada-texto">Hada</span>
                         <h3>Peluche Sylveon</h3>
                         <p class="precio">19,99 €</p>
-                        <button class="boton-comprar" data-id="3">
+                        <button class="boton-comprar">
                             Añadir al carrito
                         </button>
                     </div>
                 </article>
 
             </div>
-            <p id="sin-resultados" class="sin-resultados" hidden>
-                No se han encontrado productos.
-            </p>
+            
         </section>
 
     </main>
 
-    <!-- CARRITO -->
-    <aside id="panel-carrito" class="panel-carrito" hidden>
+  
+    <aside id="panel-carrito" class="panel-carrito">
         <div class="carrito-cabecera">
             <h2>Mi carrito</h2>
-            <button id="cerrar-carrito" aria-label="Cerrar carrito">X</button>
+            <button id="cerrar-carrito" aria-label="Cerrar carrito"></button>
         </div>
 
         <div id="contenido-carrito"></div>
@@ -159,11 +152,12 @@
 
     <!-- PIE DE PÁGINA -->
     <footer class="footer">
-        <p>Pokédex Oscura  2026</p>
+        <p>Pokédex Oscura 2026</p>
         <p>Una tienda para los amantes del universo Pokémon.</p>
     </footer>
 
     <script src="js/script.js"></script>
 
 </body>
+
 </html>
