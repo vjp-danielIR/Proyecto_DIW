@@ -4,34 +4,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Accede a tu cuenta de Pokédex Oscura.">
     <title>Iniciar sesión | Pokédex Oscura</title>
-    <link rel="stylesheet" href="css/estilos_login.css">
+    <link rel="stylesheet" href="css/estilo_login.css">
 </head>
 <body>
-
-    <header>
-        <h1>Pokédex Oscura</h1>
-        <a href="index.html">Volver a la tienda</a>
+    <header class="cabecera-login">
+        <a class="marca-login" href="index.html">Pokédex Oscura</a>
+        <a class="enlace-tienda" href="index.html">Volver a la tienda</a>
     </header>
 
     <main class="login">
-        <h2>Iniciar sesión</h2>
-        <p>Bienvenido de nuevo</p>
-
-        <form>
+        <p class="subtitulo">QUÉ BUENO VERTE</p>
+        <h1>Iniciar sesión</h1>
+        <p>Entra para seguir explorando tu colección.</p>
+        <form action="#" method="post">
             <label for="correo">Correo electrónico</label>
-            <input type="email" id="correo" name="correo"
-                   placeholder="tu correo electrónico" required>
-
+            <input type="email" id="correo" name="correo" placeholder="nombre@ejemplo.com" autocomplete="email" required>
             <label for="password">Contraseña</label>
-            <input type="password" id="password" name="password"
-                   placeholder="Tu contraseña" required>
-
+            <input type="password" id="password" name="password" placeholder="Tu contraseña" autocomplete="current-password" required>
             <button type="submit">Entrar</button>
         </form>
-
-        <p>No tienes cuenta? <a href="#">Regístrate</a></p>
+        <p class="ayuda-login">¿Aún no tienes cuenta? <a href="index.html">Explora la tienda</a></p>
     </main>
 
+    <footer class="footer-login">
+        <p>Pokédex Oscura · 2026</p>
+    </footer>
 </body>
 </html>

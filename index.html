@@ -4,160 +4,101 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pokédex Oscura | Tienda Pokémon</title>
-
-
-    <link rel="stylesheet" href="estilos/style.css">
+    <meta name="description"
+        content="Descubre una pequeña colección de productos inspirados en Pokémon de tipo Fantasma, Siniestro y Hada.">
+    <title>Pokédex Oscura | Tienda de colección</title>
+    <link rel="stylesheet" href="css/estilo_index.css">
 </head>
 
 <body>
-
     <header class="cabecera">
-        <a href="index.html" class="logo">Pokédex Oscura</a>
-
-        <nav class="menu">
+        <a class="logo" href="index.html">Pokédex Oscura</a>
+        <nav class="menu" aria-label="Navegación principal">
             <a href="index.html">Inicio</a>
             <a href="#categorias">Categorías</a>
-            <a href="#productos">Productos</a>
+            <a href="#productos">Destacados</a>
         </nav>
-
-        <button id="boton-carrito" class="boton-carrito">
-            Carrito (<span id="contador-carrito">0</span>)
-        </button>
+        <a class="enlace-cuenta" href="login.html">Iniciar sesión</a>
     </header>
 
     <main>
-
         <section class="banner">
             <div class="banner-texto">
-                <p class="subtitulo">BIENVENIDO A POKÉDEX OSCURA</p>
-                <h1>Descubre el lado más misterioso del mundo Pokémon</h1>
-                <p>
-                    Encuentra cartas, figuras y objetos de colección
-                    inspirados en tus Pokémon favoritos.
-                </p>
-                <a href="#productos" class="boton-principal">
-                    Explorar tienda
-                </a>
+                <p class="subtitulo">UNA COLECCIÓN DIFERENTE</p>
+                <h1>Un rincón para Pokémon de otro mundo</h1>
+                <p>Explora figuras, cartas y pequeños tesoros inspirados en tus tipos favoritos.</p>
+                <a class="boton-principal" href="#categorias">Descubrir categorías</a>
             </div>
-
-            <div class="banner-imagen">
-                <img src="" alt="Ilustración de temática Pokémon oscura">
+            <div class="banner-imagen" aria-hidden="true">
+                <span>👻</span>
+                <span>✨</span>
             </div>
         </section>
 
-  
-        <section id="categorias" class="seccion">
+        <section id="categorias">
             <h2>Explora por categorías</h2>
-            <p class="descripcion">
-                Encuentra productos según tu tipo Pokémon favorito.
-            </p>
-
+            <p class="descripcion">Elige el ambiente que más va contigo.</p>
             <div class="categorias">
-
-                <a href="categoria-fantasma.html" class="categoria fantasma">
-                    <img src="" alt="Categoría Fantasma">
+                <a class="categoria fantasma" href="Categoria_Fantasma.html">
+                    <span class="categoria-icono" aria-hidden="true">👻</span>
                     <h3>Fantasma</h3>
-                    <p>Misterio y oscuridad</p>
+                    <p>Misterio para tu colección</p>
+                    <span class="enlace-texto">Ver colección →</span>
                 </a>
-
-                <a href="categoria-siniestro.html" class="categoria siniestro">
-                    <img src="img/categorias/siniestro.png" alt="Categoría Siniestro">
+                <a class="categoria siniestro" href="Categoria_Siniestro.html">
+                    <span class="categoria-icono" aria-hidden="true">🌙</span>
                     <h3>Siniestro</h3>
-                    <p>El lado más oscuro</p>
+                    <p>Un toque de oscuridad</p>
+                    <span class="enlace-texto">Ver colección →</span>
                 </a>
-
-                <a href="categoria-hada.html" class="categoria hada">
-                    <img src="" alt="Categoría Hada">
+                <a class="categoria hada" href="Categoria_Hada.html">
+                    <span class="categoria-icono" aria-hidden="true">🧚</span>
                     <h3>Hada</h3>
-                    <p>Magia y fantasía</p>
+                    <p>Magia en cada detalle</p>
+                    <span class="enlace-texto">Ver colección →</span>
                 </a>
-
             </div>
         </section>
 
-
-
-        <section id="productos" class="seccion">
+        <section id="productos">
             <h2>Productos destacados</h2>
-            <p class="descripcion">
-                Descubre algunos de nuestros productos.
-            </p>
-
-            <div class="buscador">
-                <input type="text" id="buscador-productos" placeholder="Buscar productos...">
-            </div>
-
-            <div class="productos" id="lista-productos">
-
-                <article class="producto" data-nombre="Figura Gengar">
-                    <img src="" alt="Figura de Gengar">
+            <p class="descripcion">Una selección de ideas para empezar tu colección.</p>
+            <div class="productos">
+                <article class="producto fantasma">
+                    <div class="producto-imagen" aria-hidden="true">👻</div>
                     <div class="producto-info">
-                        <span class="etiqueta fantasma-texto">Fantasma</span>
+                        <span class="etiqueta fantasma-texto">FANTASMA</span>
                         <h3>Figura Gengar</h3>
                         <p class="precio">24,99 €</p>
-                        <button class="boton-comprar" data-id="1">
-                            Añadir al carrito
-                        </button>
+                        <a class="boton-comprar" href="Categoria_Fantasma.html">Ver categoría</a>
                     </div>
                 </article>
-
-                <article class="producto" >
-                    <img src=>
+                <article class="producto siniestro">
+                    <div class="producto-imagen" aria-hidden="true">🌙</div>
                     <div class="producto-info">
-                        <span class="etiqueta siniestro-texto">Siniestro</span>
+                        <span class="etiqueta siniestro-texto">SINIESTRO</span>
                         <h3>Carta Umbreon</h3>
                         <p class="precio">12,50 €</p>
-                        <button class="boton-comprar" >
-                            Añadir al carrito
-                        </button>
+                        <a class="boton-comprar" href="Categoria_Siniestro.html">Ver categoría</a>
                     </div>
                 </article>
-
-                <article class="producto">
-                    <img src="" alt="">
+                <article class="producto hada">
+                    <div class="producto-imagen" aria-hidden="true">✨</div>
                     <div class="producto-info">
-                        <span class="etiqueta hada-texto">Hada</span>
+                        <span class="etiqueta hada-texto">HADA</span>
                         <h3>Peluche Sylveon</h3>
                         <p class="precio">19,99 €</p>
-                        <button class="boton-comprar">
-                            Añadir al carrito
-                        </button>
+                        <a class="boton-comprar" href="Categoria_Hada.html">Ver categoría</a>
                     </div>
                 </article>
-
             </div>
-            
         </section>
-
     </main>
 
-  
-    <aside id="panel-carrito" class="panel-carrito">
-        <div class="carrito-cabecera">
-            <h2>Mi carrito</h2>
-            <button id="cerrar-carrito" aria-label="Cerrar carrito"></button>
-        </div>
-
-        <div id="contenido-carrito"></div>
-
-        <p class="total">
-            Total: <span id="total-carrito">0,00 €</span>
-        </p>
-
-        <button id="vaciar-carrito" class="boton-vaciar">
-            Vaciar carrito
-        </button>
-    </aside>
-
-    <!-- PIE DE PÁGINA -->
     <footer class="footer">
-        <p>Pokédex Oscura 2026</p>
-        <p>Una tienda para los amantes del universo Pokémon.</p>
+        <p>Pokédex Oscura · 2026</p>
+        <p>Un rincón para quienes disfrutan coleccionando.</p>
     </footer>
-
-    <script src="js/script.js"></script>
-
 </body>
 
 </html>
