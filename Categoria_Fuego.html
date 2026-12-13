@@ -1,33 +1,32 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Colección Fuego | Pokédex Oscura</title>
     <link rel="stylesheet" href="css/site.css">
-    <link rel="stylesheet" href="css/categoria-fuego.css">
 </head>
-<body class="tipo-fuego">
+<body>
     <header class="cabecera">
         <a class="logo" href="index.html">Pokédex Oscura</a>
-        <input id="menu-toggle" type="checkbox" aria-label="Abrir menú">
-        <label class="menu-button" for="menu-toggle" aria-label="Mostrar navegación"><span></span><span></span><span></span></label>
-        <nav class="menu" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="Categoria_Fantasma.html">Fantasma</a><a href="Categoria_Fuego.html">Fuego</a><a href="Categoria_Hada.html">Hada</a><a href="busqueda.html">Buscar</a><a href="login.html">Cuenta</a></nav>
-        <a class="button-carrito" href="pedido.html">Mi pedido</a>
+        <input id="menu-toggle" type="checkbox">
+        <label class="menu-boton" for="menu-toggle"><span></span><span></span><span></span></label>
+        <nav class="menu"><a href="index.html">Inicio</a><a href="Categoria_Fantasma.html">Fantasma</a><a href="Categoria_Fuego.html">Fuego</a><a href="Categoria_Hada.html">Hada</a><a href="busqueda.html">Buscar</a><a href="login.html">Cuenta</a></nav>
+        <a class="boton-pedido" href="pedido.html">Mi pedido</a>
     </header>
     <main>
-        <section class="hero">
-            <div><p class="eyebrow">Colección Fuego</p><h1>Calor para tu colección</h1><p>Houndoom y sus amigos están listos para ocupar un lugar en tu estantería.</p><a class="button" href="#productos">Ver figuras</a></div>
-            <div class="hero-art"><img src="img/houndoom.png" alt="Sprite retro de Houndoom"></div>
+        <section class="portada">
+            <div><h1>Fuego</h1><p>Houndoom es el que más me gusta de esta colección.</p><a class="boton" href="#productos">Ver figuras</a></div>
+            <div class="imagen-portada"><img src="img/houndoom.png" alt="Houndoom"></div>
         </section>
-        <section class="section" id="productos"><div class="section-heading"><h2>Figuras de Fuego</h2><p>Escoge tu compañero favorito.</p></div>
-            <div class="product-grid">
-                <article class="product-card"><div class="product-image"><!-- aqui --></div><div class="product-info"><span class="tag">Figura · 13 cm</span><h3>Figura Houndoom</h3><p class="price">21,50 €</p><a class="button" href="Categoria_Fuego.html#productos">Ver colección</a></div></article>
-                <article class="product-card"><div class="product-image"><!-- aqui --></div><div class="product-info"><span class="tag">Figura · 12 cm</span><h3>Figura Arcanine</h3><p class="price">22,90 €</p><a class="button" href="Categoria_Fuego.html#productos">Ver colección</a></div></article>
-                <article class="product-card"><div class="product-image"><!-- aqui --></div><div class="product-info"><span class="tag">Figura · 9 cm</span><h3>Figura Vulpix</h3><p class="price">16,50 €</p><a class="button" href="Categoria_Fuego.html#productos">Ver colección</a></div></article>
+        <section class="seccion" id="productos"><h2>Figuras de Fuego</h2>
+            <div class="rejilla-productos">
+                <article class="tarjeta"><div class="imagen-producto"></div><div class="info-producto"><h3>Figura Houndoom</h3><p class="precio">21,50 €</p></div></article>
+                <article class="tarjeta"><div class="imagen-producto"></div><div class="info-producto"><h3>Figura Arcanine</h3><p class="precio">22,90 €</p></div></article>
+                <article class="tarjeta"><div class="imagen-producto"></div><div class="info-producto"><h3>Figura Vulpix</h3><p class="precio">16,50 €</p></div></article>
             </div>
         </section>
     </main>
-    <footer class="footer"><p>Pokédex Oscura · Encuentra aquí tu figura de Fuego favorita.</p><p>Sprite retro de PokeAPI. · <a href="index.html">Volver al inicio</a></p></footer>
+    <footer class="pie"><p>Pokédex Oscura · Esta web es una muestra.</p><p><a href="index.html">Volver al inicio</a></p></footer>
 </body>
 </html>
