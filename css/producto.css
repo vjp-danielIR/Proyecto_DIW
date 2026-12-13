@@ -1,0 +1,19 @@
+.detail-art {
+    border-color: #66518a;
+    background: #20172f;
+}
+
+.detail-layout .panel {
+    border-color: #66518a;
+    background: #211a2d;
+}
+
+.detail-layout .tag,
+.detail-layout .price {
+    color: #c3a8ff;
+}
+
+.detail-layout .button {
+    margin-top: 12px;
+    background: #a988ed;
+}

@@ -1,0 +1,31 @@
+body.tipo-fantasma {
+    background: #130f1d;
+}
+
+.tipo-fantasma .cabecera,
+.tipo-fantasma .footer {
+    background: #1b1528;
+}
+
+.tipo-fantasma .hero {
+    border-color: #66518a;
+    background: linear-gradient(130deg, #241a36, #100e19);
+    box-shadow: 0 12px 35px #090711;
+}
+
+.tipo-fantasma .eyebrow,
+.tipo-fantasma .tag,
+.tipo-fantasma .price,
+.tipo-fantasma .section-heading h2 {
+    color: #c3a8ff;
+}
+
+.tipo-fantasma .button {
+    background: #a988ed;
+    color: #1a1228;
+}
+
+.tipo-fantasma .product-image,
+.tipo-fantasma .detail-art {
+    background: #20172f;
+}

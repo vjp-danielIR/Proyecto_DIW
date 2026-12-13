@@ -1,0 +1,30 @@
+body.tipo-hada {
+    background: #1b1420;
+}
+
+.tipo-hada .cabecera,
+.tipo-hada .footer {
+    background: #281b2d;
+}
+
+.tipo-hada .hero {
+    border-color: #875679;
+    background: linear-gradient(130deg, #39243a, #211927);
+}
+
+.tipo-hada .eyebrow,
+.tipo-hada .tag,
+.tipo-hada .price,
+.tipo-hada .section-heading h2 {
+    color: #f2a4ce;
+}
+
+.tipo-hada .button {
+    background: #f2a4ce;
+    color: #351c2d;
+}
+
+.tipo-hada .product-image,
+.tipo-hada .detail-art {
+    background: #302033;
+}

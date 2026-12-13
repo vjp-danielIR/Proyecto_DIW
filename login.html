@@ -4,25 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Iniciar sesión | Pokédex Oscura</title>
-    <link rel="stylesheet" href="css/estilo_login.css">
+    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="css/login.css">
 </head>
 <body>
     <header class="cabecera">
-        <a href="index.html" class="logo">Pokédex Oscura</a>
-        <nav class="menu" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="registro.html">Crear cuenta</a></nav>
+        <a class="logo" href="index.html">Pokédex Oscura</a>
+        <input id="menu-toggle" type="checkbox" aria-label="Abrir menú">
+        <label class="menu-button" for="menu-toggle" aria-label="Mostrar navegación"><span></span><span></span><span></span></label>
+        <nav class="menu" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="Categoria_Fantasma.html">Fantasma</a><a href="Categoria_Fuego.html">Fuego</a><a href="Categoria_Hada.html">Hada</a><a href="busqueda.html">Buscar</a><a href="registro.html">Crear cuenta</a></nav>
+        <a class="button-carrito" href="pedido.html">Mi pedido</a>
     </header>
-    <main class="login">
-        <h1>Iniciar sesión</h1>
-        <p>Accede a tu colección y a tus pedidos.</p>
-        <form action="#" method="get">
-            <label for="correo">Correo electrónico</label>
-            <input type="email" id="correo" name="correo" placeholder="tu@correo.com" autocomplete="email" required>
-            <label for="password">Contraseña</label>
-            <input type="password" id="password" name="password" autocomplete="current-password" minlength="8" required>
-            <button type="submit">Entrar</button>
-        </form>
-        <p class="login-enlace">¿No tienes cuenta? <a href="registro.html">Regístrate</a></p>
+    <main>
+        <section class="panel form-panel login-panel">
+            <p class="eyebrow">Qué bueno verte</p>
+            <h1>Inicia sesión</h1>
+            <p class="lead">Entra y vuelve a tu colección.</p>
+            <div class="form-stack">
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" placeholder="nombre@ejemplo.com" autocomplete="email">
+                <label for="password">Contraseña</label>
+                <input type="password" id="password" name="password" autocomplete="current-password">
+                <button type="button">Entrar</button>
+            </div>
+            <p class="muted">¿Aún no tienes cuenta? <a href="registro.html">Regístrate aquí</a>.</p>
+            <p class="field-help">Es una página de muestra; no guarda tus datos.</p>
+        </section>
     </main>
-    <footer class="footer"><p>Pokédex Oscura · <a href="mockup.html">Especificación del mockup</a></p></footer>
+    <footer class="footer"><p>Pokédex Oscura · Tu colección te espera.</p><p><a href="index.html">Volver a la tienda</a></p></footer>
 </body>
 </html>

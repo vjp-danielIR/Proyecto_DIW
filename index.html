@@ -3,90 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pokédex Oscura | Tienda Pokémon</title>
-    <link rel="stylesheet" href="css/estilo_index.css">
+    <title>Pokédex Oscura | Tienda de coleccionismo</title>
+    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="css/index.css">
 </head>
 <body>
     <header class="cabecera">
-        <a href="index.html" class="logo">Pokédex Oscura</a>
+        <a class="logo" href="index.html">Pokédex Oscura</a>
+        <input id="menu-toggle" type="checkbox" aria-label="Abrir menú">
+        <label class="menu-button" for="menu-toggle" aria-label="Mostrar navegación"><span></span><span></span><span></span></label>
         <nav class="menu" aria-label="Navegación principal">
-            <a href="index.html">Inicio</a>
-            <a href="#categorias">Categorías</a>
-            <a href="busqueda.html">Buscar</a>
-            <a href="login.html">Iniciar sesión</a>
+            <a href="index.html">Inicio</a><a href="Categoria_Fantasma.html">Fantasma</a><a href="Categoria_Fuego.html">Fuego</a><a href="Categoria_Hada.html">Hada</a><a href="busqueda.html">Buscar</a><a href="login.html">Cuenta</a>
         </nav>
-        <a class="boton-carrito" href="pedido.html">Mi pedido</a>
+        <a class="button-carrito" href="pedido.html">Mi pedido</a>
     </header>
-
     <main>
-        <section class="banner">
-            <div class="banner-texto">
-                <p class="subtitulo">COLECCIONA TUS FAVORITOS</p>
-                <h1>Un mundo Pokémon por descubrir</h1>
-                <p>Sobres de cartas y figuras para ampliar tu colección, sea cual sea tu tipo favorito.</p>
-                <a class="boton-principal" href="#productos">Explorar productos</a>
+        <section class="hero">
+            <div>
+                <p class="eyebrow">Bienvenido a la tienda</p>
+                <h1>Encuentra tu próxima figura</h1>
+                <p>Figuras y cartas para darle un poco más de vida a tu colección.</p>
+                <a class="button" href="#seleccion">Ver productos</a>
             </div>
-            <div class="banner-imagen">Sobres y figuras Pokémon</div>
+            <div class="hero-art"><img src="img/gengar.png" alt="Sprite retro de Gengar"></div>
         </section>
-
-        <section class="seccion" id="categorias">
-            <h2>Explora por tipo</h2>
-            <p class="descripcion">Encuentra sobres y figuras inspirados en cada equipo Pokémon.</p>
-            <div class="categorias">
-                <a class="categoria fantasma" href="Categoria_Fantasma.html">
-                    <h3>Fantasma</h3><p>Misterio en cada sobre.</p>
-                </a>
-                <a class="categoria siniestro" href="Categoria_Siniestro.html">
-                    <h3>Siniestro</h3><p>Figuras con carácter.</p>
-                </a>
-                <a class="categoria hada" href="Categoria_Hada.html">
-                    <h3>Hada</h3><p>Un toque de magia.</p>
-                </a>
+        <section class="section" id="categorias">
+            <div class="section-heading"><h2>Explora las categorías</h2><p>Elige el tipo que más te gusta.</p></div>
+            <div class="category-grid">
+                <a class="category-card category-ghost" href="Categoria_Fantasma.html"><div class="category-image"><!-- aqui --></div><h3>Fantasma</h3><p>Gengar y sus amigos, listos para la vitrina.</p></a>
+                <a class="category-card category-fire" href="Categoria_Fuego.html"><div class="category-image"><!-- aqui --></div><h3>Fuego</h3><p>Figuras de fuego con mucha energía.</p></a>
+                <a class="category-card category-fairy" href="Categoria_Hada.html"><div class="category-image"><!-- aqui --></div><h3>Hada</h3><p>Colores suaves y figuras llenas de encanto.</p></a>
             </div>
         </section>
-
-        <section class="seccion" id="productos">
-            <h2>Favoritos de la colección</h2>
-            <p class="descripcion">Sobres y figuras seleccionados para empezar.</p>
-            <form class="buscador" action="busqueda.html" method="get">
-                <label for="buscador-productos">Buscar en la tienda</label>
-                <div class="buscador-campo">
-                    <input type="search" id="buscador-productos" name="q" placeholder="Ej.: Gengar, sobres..." required>
-                    <button class="boton-principal" type="submit">Buscar</button>
-                </div>
+        <section class="section" id="seleccion">
+            <div class="section-heading"><h2>Algunos favoritos</h2><p>Unas ideas para empezar tu colección.</p></div>
+            <form class="search-form" action="busqueda.html" method="get">
+                <label for="q-home">¿Qué estás buscando?</label>
+                <div class="search-row"><input id="q-home" type="search" name="q" placeholder="Prueba con Gengar o Sylveon" required maxlength="60"><button type="submit">Buscar</button></div>
             </form>
-            <div class="productos">
-                <article class="producto">
-                    <div class="producto-art fantasma-art">Figura Gengar</div>
-                    <div class="producto-info">
-                        <span class="etiqueta fantasma-texto">Tipo Fantasma · Figura</span>
-                        <h3>Figura Gengar</h3><p class="precio">24,99 €</p>
-                        <a class="boton-comprar" href="producto.html">Ver producto</a>
-                    </div>
-                </article>
-                <article class="producto">
-                    <div class="producto-art siniestro-art">Sobre de cartas Siniestro</div>
-                    <div class="producto-info">
-                        <span class="etiqueta siniestro-texto">Tipo Siniestro · Sobre</span>
-                        <h3>Sobre Noche Oscura</h3><p class="precio">5,50 €</p>
-                        <a class="boton-comprar" href="Categoria_Siniestro.html">Ver categoría</a>
-                    </div>
-                </article>
-                <article class="producto">
-                    <div class="producto-art hada-art">Figura Sylveon</div>
-                    <div class="producto-info">
-                        <span class="etiqueta hada-texto">Tipo Hada · Figura</span>
-                        <h3>Figura Sylveon</h3><p class="precio">19,99 €</p>
-                        <a class="boton-comprar" href="Categoria_Hada.html">Ver categoría</a>
-                    </div>
-                </article>
+            <div class="product-grid">
+                <article class="product-card"><div class="product-image"><!-- aqui --></div><div class="product-info"><span class="tag">Fantasma · figura</span><h3>Figura Gengar</h3><p class="price">24,99 €</p><a class="button" href="producto.html">Ver detalles</a></div></article>
+                <article class="product-card"><div class="product-image"><!-- aqui --></div><div class="product-info"><span class="tag">Fuego · figura</span><h3>Figura Houndoom</h3><p class="price">21,50 €</p><a class="button" href="Categoria_Fuego.html">Ver colección</a></div></article>
+                <article class="product-card"><div class="product-image"><!-- aqui --></div><div class="product-info"><span class="tag">Hada · figura</span><h3>Figura Sylveon</h3><p class="price">19,99 €</p><a class="button" href="Categoria_Hada.html">Ver colección</a></div></article>
             </div>
         </section>
     </main>
-
-    <footer class="footer">
-        <p>Pokédex Oscura · Tienda para coleccionistas Pokémon</p>
-        <p><a href="mockup.html">Ver especificación del mockup</a> · <a href="registro.html">Crear cuenta</a></p>
-    </footer>
+    <footer class="footer"><p>Pokédex Oscura · Un buen sitio para encontrar tu próxima figura.</p><p>Sprites retro de PokeAPI. · <a href="registro.html">Crear cuenta</a></p></footer>
 </body>
 </html>

@@ -3,69 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tipo Fantasma | Pokédex Oscura</title>
-    <link rel="stylesheet" href="css/estilo_categoria_fantasma.css">
+    <title>Colección Fantasma | Pokédex Oscura</title>
+    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="css/categoria-fantasma.css">
 </head>
 <body class="tipo-fantasma">
     <header class="cabecera">
-        <a href="index.html" class="logo">Pokédex Oscura</a>
-        <nav class="menu" aria-label="Navegación principal">
-            <a href="index.html">Inicio</a>
-            <a href="Categoria_Siniestro.html">Siniestro</a>
-            <a href="Categoria_Hada.html">Hada</a>
-            <a href="busqueda.html">Buscar</a>
-        </nav>
-        <a class="boton-carrito" href="pedido.html">Mi pedido</a>
+        <a class="logo" href="index.html">Pokédex Oscura</a>
+        <input id="menu-toggle" type="checkbox" aria-label="Abrir menú">
+        <label class="menu-button" for="menu-toggle" aria-label="Mostrar navegación"><span></span><span></span><span></span></label>
+        <nav class="menu" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="Categoria_Fantasma.html">Fantasma</a><a href="Categoria_Fuego.html">Fuego</a><a href="Categoria_Hada.html">Hada</a><a href="busqueda.html">Buscar</a><a href="login.html">Cuenta</a></nav>
+        <a class="button-carrito" href="pedido.html">Mi pedido</a>
     </header>
-
     <main>
-        <section class="banner">
-            <div class="banner-texto">
-                <p class="subtitulo">COLECCIÓN POR TIPO</p>
-                <h1>Pokémon Fantasma</h1>
-                <p>Sobres y figuras para quienes coleccionan Pokémon de tipo Fantasma.</p>
-                <a class="boton-principal" href="#productos">Ver colección</a>
-            </div>
-            <div class="banner-imagen">Colección Fantasma</div>
+        <section class="hero">
+            <div><p class="eyebrow">Colección Fantasma</p><h1>Un toque de misterio</h1><p>Gengar y Mimikyu ponen las sonrisas y los sustos. Elige tu favorito para la vitrina.</p><a class="button" href="#productos">Ver figuras</a></div>
+            <div class="hero-art"><img src="img/mimikyu.png" alt="Sprite retro de Mimikyu"></div>
         </section>
-
-        <section class="seccion" id="productos">
-            <h2>Sobres y figuras Fantasma</h2>
-            <p class="descripcion">Productos inspirados en Gengar, Mimikyu y otros Pokémon.</p>
-            <div class="productos">
-                <article class="producto">
-                    <div class="producto-imagen">Gengar</div>
-                    <div class="producto-info">
-                        <span class="etiqueta">Figura</span>
-                        <h3>Figura Gengar</h3>
-                        <p class="precio">24,99 €</p>
-                        <a class="boton-comprar" href="producto.html">Ver producto</a>
-                    </div>
-                </article>
-                <article class="producto">
-                    <div class="producto-imagen">Sobre de cartas</div>
-                    <div class="producto-info">
-                        <span class="etiqueta">Sobre de cartas</span>
-                        <h3>Sobre Noche Espectral</h3>
-                        <p class="precio">5,50 €</p>
-                        <a class="boton-comprar" href="pedido.html">Añadir al pedido</a>
-                    </div>
-                </article>
-                <article class="producto">
-                    <div class="producto-imagen">Mimikyu</div>
-                    <div class="producto-info">
-                        <span class="etiqueta">Figura</span>
-                        <h3>Figura Mimikyu</h3>
-                        <p class="precio">18,99 €</p>
-                        <a class="boton-comprar" href="pedido.html">Añadir al pedido</a>
-                    </div>
-                </article>
+        <section class="section" id="productos"><div class="section-heading"><h2>Figuras Fantasma</h2><p>Unos compañeros con mucho carácter.</p></div>
+            <div class="product-grid">
+                <article class="product-card"><div class="product-image"><!-- aqui --></div><div class="product-info"><span class="tag">Figura · 12 cm</span><h3>Figura Gengar</h3><p class="price">24,99 €</p><a class="button" href="producto.html">Ver detalles</a></div></article>
+                <article class="product-card"><div class="product-image"><!-- aqui --></div><div class="product-info"><span class="tag">Figura · 9 cm</span><h3>Figura Mimikyu</h3><p class="price">18,99 €</p><a class="button" href="Categoria_Fantasma.html#productos">Ver colección</a></div></article>
+                <article class="product-card"><div class="product-image"><!-- aqui --></div><div class="product-info"><span class="tag">Colección · 10 piezas</span><h3>Mini figuras Fantasma</h3><p class="price">16,50 €</p><a class="button" href="Categoria_Fantasma.html#productos">Ver colección</a></div></article>
             </div>
         </section>
     </main>
-
-    <footer class="footer">
-        <p>Pokédex Oscura · <a href="index.html">Volver al inicio</a></p>
-    </footer>
+    <footer class="footer"><p>Pokédex Oscura · Encuentra aquí tu figura Fantasma favorita.</p><p>Sprite retro de PokeAPI. · <a href="index.html">Volver al inicio</a></p></footer>
 </body>
 </html>

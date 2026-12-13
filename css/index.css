@@ -1,0 +1,34 @@
+.hero {
+    background: linear-gradient(125deg, #242135, #382d54);
+}
+
+.category-ghost {
+    border-top-color: #bca3f5;
+    background: linear-gradient(145deg, #242135, #302542);
+}
+
+.category-fire {
+    border-top-color: #ffad69;
+    background: linear-gradient(145deg, #281716, #49251b);
+}
+
+.category-fairy {
+    border-top-color: #f29bc8;
+    background: linear-gradient(145deg, #282036, #3b2945);
+}
+
+.category-image {
+    min-height: 120px;
+    margin-bottom: 14px;
+    border: 1px dashed #716985;
+    border-radius: 10px;
+    background: #1d192b;
+}
+
+.category-fire .category-image {
+    background: #281716;
+}
+
+.category-fairy .category-image {
+    background: #302033;
+}
