@@ -1,0 +1,42 @@
+.detalle {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 24px;
+    padding: 18px 0 46px;
+}
+
+.arte-detalle {
+    display: grid;
+    min-height: 360px;
+    place-items: center;
+    overflow: hidden;
+    border: 1px solid #49435d;
+    border-radius: 12px;
+    background: #1d192b;
+}
+
+.arte-detalle img {
+    width: 100%;
+    height: 360px;
+    object-fit: contain;
+}
+
+.caracteristicas {
+    padding-left: 20px;
+    color: #c4bfd2;
+}
+
+@media (max-width: 760px) {
+    .detalle {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .arte-detalle,
+    .arte-detalle img {
+        min-height: 250px;
+        height: 250px;
+    }
+}

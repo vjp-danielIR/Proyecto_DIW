@@ -1,18 +1,23 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pokédex Oscura | Tienda de coleccionismo</title>
     <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="css/index.css">
 </head>
+
 <body>
     <header class="cabecera">
         <a class="logo" href="index.html">Pokédex Oscura</a>
-        <input id="menu-toggle" type="checkbox">
-        <label class="menu-boton" for="menu-toggle"><span></span><span></span><span></span></label>
+        <input id="menu-movil" type="checkbox">
+        <label class="menu-boton" for="menu-movil"><span></span><span></span><span></span></label>
         <nav class="menu">
-            <a href="index.html">Inicio</a><a href="Categoria_Fantasma.html">Fantasma</a><a href="Categoria_Fuego.html">Fuego</a><a href="Categoria_Hada.html">Hada</a><a href="busqueda.html">Buscar</a><a href="login.html">Cuenta</a>
+            <a href="index.html">Inicio</a><a href="Categoria_Fantasma.html">Fantasma</a><a
+                href="Categoria_Fuego.html">Fuego</a><a href="Categoria_Hada.html">Hada</a><a
+                href="busqueda.html">Buscar</a><a href="login.html">Cuenta</a>
         </nav>
         <a class="boton-pedido" href="pedido.html">Mi pedido</a>
     </header>
@@ -21,31 +26,66 @@
             <div>
                 <h1>Encuentra tu próxima figura</h1>
                 <p>Me gustan las figuras con cara de pocos amigos; por eso empecé por Gengar.</p>
-                <a class="boton" href="#seleccion">Ver productos</a>
+                <a class="boton" href="#productos">Ver productos</a>
             </div>
             <div class="imagen-portada"><img src="img/gengar.png" alt="Gengar"></div>
         </section>
         <section class="seccion" id="categorias">
             <h2>Categorías</h2>
-            <div class="rejilla-categorias">
-                <a class="categoria" href="Categoria_Fantasma.html"><div class="imagen-categoria"></div><h3>Fantasma</h3><p>Gengar y compañía.</p></a>
-                <a class="categoria" href="Categoria_Fuego.html"><div class="imagen-categoria"></div><h3>Fuego</h3><p>Figuras de tipo Fuego.</p></a>
-                <a class="categoria" href="Categoria_Hada.html"><div class="imagen-categoria"></div><h3>Hada</h3><p>Figuras de tipo Hada.</p></a>
+            <div class="rejilla">
+                <a class="categoria" href="Categoria_Fantasma.html">
+                    <div class="imagen-categoria"></div>
+                    <h3>Fantasma</h3>
+                    <p>Gengar y compañía.</p>
+                </a>
+                <a class="categoria" href="Categoria_Fuego.html">
+                    <div class="imagen-categoria"></div>
+                    <h3>Fuego</h3>
+                    <p>Figuras de tipo Fuego.</p>
+                </a>
+                <a class="categoria" href="Categoria_Hada.html">
+                    <div class="imagen-categoria"></div>
+                    <h3>Hada</h3>
+                    <p>Figuras de tipo Hada.</p>
+                </a>
             </div>
         </section>
-        <section class="seccion" id="seleccion">
+        <section class="seccion" id="productos">
             <h2>Productos</h2>
             <form class="formulario" action="busqueda.html" method="get">
-                <label for="q-home">¿Qué buscas?</label>
-                <div class="fila-busqueda"><input id="q-home" type="search" name="q" placeholder="Gengar o Sylveon" required maxlength="60"><button type="submit">Buscar</button></div>
+                <label for="termino-inicio">¿Qué buscas?</label>
+                <div class="fila-busqueda"><input id="termino-inicio" type="search" name="termino" placeholder="Gengar o Sylveon"
+                        required maxlength="60"><button type="submit">Buscar</button></div>
             </form>
-            <div class="rejilla-productos">
-                <article class="tarjeta"><div class="imagen-producto"></div><div class="info-producto"><h3>Figura Gengar</h3><p class="precio">24,99 €</p><a class="boton" href="producto.html">Ver detalles</a></div></article>
-                <article class="tarjeta"><div class="imagen-producto"></div><div class="info-producto"><h3>Figura Houndoom</h3><p class="precio">21,50 €</p><a class="boton" href="Categoria_Fuego.html">Ver colección</a></div></article>
-                <article class="tarjeta"><div class="imagen-producto"></div><div class="info-producto"><h3>Figura Sylveon</h3><p class="precio">19,99 €</p><a class="boton" href="Categoria_Hada.html">Ver colección</a></div></article>
+            <div class="rejilla">
+                <article class="tarjeta">
+                    <div class="imagen-producto"></div>
+                    <div class="info-producto">
+                        <h3>Figura Gengar</h3>
+                        <p class="precio">24,99 €</p><a class="boton" href="producto.html">Ver detalles</a>
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <div class="imagen-producto"></div>
+                    <div class="info-producto">
+                        <h3>Figura Houndoom</h3>
+                        <p class="precio">21,50 €</p><a class="boton" href="Categoria_Fuego.html">Ver colección</a>
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <div class="imagen-producto"></div>
+                    <div class="info-producto">
+                        <h3>Figura Sylveon</h3>
+                        <p class="precio">19,99 €</p><a class="boton" href="Categoria_Hada.html">Ver colección</a>
+                    </div>
+                </article>
             </div>
         </section>
     </main>
-    <footer class="pie"><p>Pokédex Oscura · Esta web es una muestra.</p><p><a href="registro.html">Crear cuenta</a></p></footer>
+    <footer class="pie">
+        <p>Pokédex Oscura · Esta web es una muestra.</p>
+        <p><a href="registro.html">Crear cuenta</a></p>
+    </footer>
 </body>
+
 </html>

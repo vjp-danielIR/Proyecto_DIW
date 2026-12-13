@@ -1,34 +1,43 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Iniciar sesión | Pokédex Oscura</title>
     <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="css/login.css">
 </head>
+
 <body>
     <header class="cabecera">
         <a class="logo" href="index.html">Pokédex Oscura</a>
-        <input id="menu-toggle" type="checkbox">
-        <label class="menu-boton" for="menu-toggle"><span></span><span></span><span></span></label>
-        <nav class="menu"><a href="index.html">Inicio</a><a href="Categoria_Fantasma.html">Fantasma</a><a href="Categoria_Fuego.html">Fuego</a><a href="Categoria_Hada.html">Hada</a><a href="busqueda.html">Buscar</a><a href="registro.html">Crear cuenta</a></nav>
+        <input id="menu-movil" type="checkbox">
+        <label class="menu-boton" for="menu-movil"><span></span><span></span><span></span></label>
+        <nav class="menu"><a href="index.html">Inicio</a><a href="Categoria_Fantasma.html">Fantasma</a><a
+                href="Categoria_Fuego.html">Fuego</a><a href="Categoria_Hada.html">Hada</a><a
+                href="busqueda.html">Buscar</a><a href="registro.html">Crear cuenta</a></nav>
         <a class="boton-pedido" href="pedido.html">Mi pedido</a>
     </header>
     <main>
         <section class="panel formulario-cuenta">
             <h1>Inicia sesión</h1>
             <p>Entra con tu correo y contraseña.</p>
-            <form class="lista-formulario" method="post">
+            <form class="formulario" method="post">
                 <label for="correo">Correo electrónico</label>
                 <input type="email" id="correo" name="correo" required>
-                <label for="password">Contraseña</label>
-                <input type="password" id="password" name="password" required>
+                <label for="contrasena">Contraseña</label>
+                <input type="password" id="contrasena" name="contrasena" required>
                 <button type="submit">Entrar</button>
             </form>
             <p>¿No tienes cuenta? <a href="registro.html">Regístrate</a>.</p>
             <p>Es una muestra; no se guardan datos.</p>
         </section>
     </main>
-    <footer class="pie"><p>Pokédex Oscura · Esta web es una muestra.</p><p><a href="index.html">Volver a la tienda</a></p></footer>
+    <footer class="pie">
+        <p>Pokédex Oscura · Esta web es una muestra.</p>
+        <p><a href="index.html">Volver a la tienda</a></p>
+    </footer>
 </body>
+
 </html>

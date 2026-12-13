@@ -1,0 +1,7 @@
+.formulario.panel {
+    max-width: 720px;
+}
+
+.formulario.panel button {
+    min-width: 120px;
+}
