@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,46 +7,57 @@
     <link rel="stylesheet" href="css/site.css">
     <link rel="stylesheet" href="css/producto.css">
 </head>
-
 <body>
     <header class="cabecera">
         <a class="logo" href="index.html">Pokédex Oscura</a>
-        <input id="menu-movil" type="checkbox">
-        <label class="menu-boton" for="menu-movil"><span></span><span></span><span></span></label>
-        <nav class="menu"><a href="index.html">Inicio</a><a href="Categoria_Fantasma.html">Fantasma</a><a
-                href="Categoria_Fuego.html">Fuego</a><a href="Categoria_Hada.html">Hada</a><a
-                href="busqueda.html">Buscar</a><a href="login.html">Cuenta</a></nav>
+        <nav class="menu" aria-label="Navegación principal">
+            <a href="index.html">Inicio</a>
+            <a href="Categoria_Fantasma.html">Fantasma</a>
+            <a href="Categoria_Fuego.html">Fuego</a>
+            <a href="Categoria_Hada.html">Hada</a>
+            <a href="busqueda.html">Buscar</a>
+            <a href="login.html">Cuenta</a>
+        </nav>
         <a class="boton-pedido" href="pedido.html">Mi pedido</a>
     </header>
+
     <main>
-        <div class="intro">
+        <section class="intro">
             <h1>Figura Gengar</h1>
             <p>Una sonrisa enorme y un poco siniestra para la estantería.</p>
-        </div>
+        </section>
+
         <section class="detalle">
-            <div class="arte-detalle"></div>
+            <div class="arte-detalle">
+                <img src="img/gengar.png" alt="Figura de Gengar">
+            </div>
             <div class="panel">
                 <p><strong>Precio:</strong> <span class="precio">24,99 €</span></p>
-                <p>Gengar es de esos Pokémon que quedan bien en cualquier rincón. La sonrisa y las púas le dan un
-                    aspecto travieso; yo lo pondría junto a otros de tipo Fantasma.</p>
+                <p>
+                    Gengar es de esos Pokémon que quedan bien en cualquier rincón. La sonrisa y las
+                    púas le dan un aspecto travieso; yo lo pondría junto a otros de tipo Fantasma.
+                </p>
                 <ul class="caracteristicas">
                     <li>Altura aproximada: 12 cm.</li>
                     <li>Incluye figura y base.</li>
                     <li>Tipo: Fantasma.</li>
                 </ul>
-                <a class="boton" href="pedido.html">Ver el pedido de muestra</a>
+                <a class="boton" href="pedido.html">Ver pedido de muestra</a>
             </div>
         </section>
+
         <section class="seccion">
             <h2>También te puede gustar</h2>
-            <p><a href="Categoria_Fantasma.html">Ver la colección Fantasma</a> · <a href="Categoria_Fuego.html">Ver la
-                    colección Fuego</a></p>
+            <p>
+                <a href="Categoria_Fantasma.html">Colección Fantasma</a> ·
+                <a href="Categoria_Fuego.html">Colección Fuego</a>
+            </p>
         </section>
     </main>
+
     <footer class="pie">
         <p>Pokédex Oscura · Esta web es una muestra.</p>
-        <p><a href="Categoria_Fantasma.html">Ver más Fantasma</a> · <a href="index.html">Volver al inicio</a></p>
+        <p><a href="index.html">Volver al inicio</a></p>
     </footer>
 </body>
-
 </html>

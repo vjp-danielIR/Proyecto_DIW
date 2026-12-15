@@ -22,6 +22,12 @@
     background: #1d192b;
 }
 
+.imagen-pedido img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
 .articulo-pedido p {
     margin-bottom: 4px;
 }
