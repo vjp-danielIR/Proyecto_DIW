@@ -1,72 +1,64 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explora la colección de productos de tipo Hada de Pokédex Oscura.">
-    <title>Tipo Hada | Pokédex Oscura</title>
-    <link rel="stylesheet" href="css/estilo_index.css">
+    <title>Colección Hada | Pokédex Oscura</title>
+    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="css/categoria-hada.css">
 </head>
-<body class="tipo-hada">
+
+<body>
     <header class="cabecera">
         <a class="logo" href="index.html">Pokédex Oscura</a>
-        <nav class="menu" aria-label="Navegación principal">
-            <a href="index.html">Inicio</a>
-            <a href="index.html#categorias">Categorías</a>
-            <a href="#productos">Productos</a>
-        </nav>
-        <a class="enlace-cuenta" href="login.html">Iniciar sesión</a>
+        <input id="menu-movil" type="checkbox">
+        <label class="menu-boton" for="menu-movil"><span></span><span></span><span></span></label>
+        <nav class="menu"><a href="index.html">Inicio</a><a href="Categoria_Fantasma.html">Fantasma</a><a
+                href="Categoria_Fuego.html">Fuego</a><a href="Categoria_Hada.html">Hada</a><a
+                href="busqueda.html">Buscar</a><a href="login.html">Cuenta</a></nav>
+        <a class="boton-pedido" href="pedido.html">Mi pedido</a>
     </header>
-
     <main>
-        <section class="banner banner-categoria hada">
-            <div class="banner-texto">
-                <p class="subtitulo">COLECCIÓN HADA</p>
-                <h1>Un toque de magia para tu día</h1>
-                <p>Colores suaves y detalles encantadores para hacer brillar tu colección.</p>
-                <a class="boton-principal" href="#productos">Ver productos</a>
+        <section class="portada">
+            <div>
+                <h1>Hada</h1>
+                <p>La colección más colorida; Sylveon es mi favorito.</p><a class="boton" href="#productos">Ver
+                    figuras</a>
             </div>
-            <div class="banner-imagen" aria-hidden="true"><span>🧚</span><span>✨</span></div>
+            <div class="imagen-portada"><img src="img/sylveon.png" alt="Sylveon"></div>
         </section>
-
-        <section id="productos">
-            <h2>Selección Hada</h2>
-            <p class="descripcion">Una colección llena de color, fantasía y pequeños detalles.</p>
-            <div class="productos">
-                <article class="producto hada">
-                    <div class="producto-imagen" aria-hidden="true">✨</div>
-                    <div class="producto-info">
-                        <span class="etiqueta hada-texto">PELUCHE</span>
-                        <h3>Peluche Sylveon</h3>
+        <section class="seccion" id="productos">
+            <h2>Figuras Hada</h2>
+            <div class="rejilla">
+                <article class="tarjeta">
+                    <div class="imagen-producto"></div>
+                    <div class="info-producto">
+                        <h3>Figura Sylveon</h3>
                         <p class="precio">19,99 €</p>
-                        <a class="boton-comprar" href="index.html#productos">Volver a destacados</a>
                     </div>
                 </article>
-                <article class="producto hada">
-                    <div class="producto-imagen" aria-hidden="true">🌸</div>
-                    <div class="producto-info">
-                        <span class="etiqueta hada-texto">DECORACIÓN</span>
-                        <h3>Figura floral</h3>
-                        <p class="precio">16,50 €</p>
-                        <a class="boton-comprar" href="index.html#productos">Volver a destacados</a>
+                <article class="tarjeta">
+                    <div class="imagen-producto"></div>
+                    <div class="info-producto">
+                        <h3>Mini figuras Hada</h3>
+                        <p class="precio">15,75 €</p>
                     </div>
                 </article>
-                <article class="producto hada">
-                    <div class="producto-imagen" aria-hidden="true">🦋</div>
-                    <div class="producto-info">
-                        <span class="etiqueta hada-texto">ACCESORIO</span>
-                        <h3>Pin brillante</h3>
-                        <p class="precio">8,50 €</p>
-                        <a class="boton-comprar" href="index.html#productos">Volver a destacados</a>
+                <article class="tarjeta">
+                    <div class="imagen-producto"></div>
+                    <div class="info-producto">
+                        <h3>Sobre Hada</h3>
+                        <p class="precio">5,50 €</p>
                     </div>
                 </article>
             </div>
         </section>
     </main>
-
-    <footer class="footer">
-        <p>Pokédex Oscura · 2026</p>
+    <footer class="pie">
+        <p>Pokédex Oscura · Esta web es una muestra.</p>
         <p><a href="index.html">Volver al inicio</a></p>
     </footer>
 </body>
+
 </html>

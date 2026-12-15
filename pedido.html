@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi pedido | Pokédex Oscura</title>
+    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="css/pedido.css">
+</head>
+
+<body>
+    <header class="cabecera">
+        <a class="logo" href="index.html">Pokédex Oscura</a>
+        <input id="menu-movil" type="checkbox">
+        <label class="menu-boton" for="menu-movil"><span></span><span></span><span></span></label>
+        <nav class="menu"><a href="index.html">Inicio</a><a href="Categoria_Fantasma.html">Fantasma</a><a
+                href="Categoria_Fuego.html">Fuego</a><a href="Categoria_Hada.html">Hada</a><a
+                href="busqueda.html">Buscar</a><a href="login.html">Cuenta</a></nav>
+        <a class="boton-pedido" href="pedido.html">Mi pedido</a>
+    </header>
+    <main>
+        <section class="intro">
+            <h1>Mi pedido</h1>
+            <p>Este es un pedido de muestra.</p>
+        </section>
+        <section class="pedido">
+            <div class="panel">
+                <h2>Tu selección</h2>
+                <div class="articulo-pedido">
+                    <div class="imagen-pedido"></div>
+                    <div><strong>Figura Gengar</strong>
+                        <p>Figura Fantasma · 12 cm</p>
+                        <p class="precio">24,99 €</p>
+                    </div><span>1 unidad</span>
+                </div>
+                <div class="total"><span>Total</span><span>24,99 €</span></div>
+            </div>
+            <div class="panel">
+                <h2>Forma de pago</h2>
+                <p>No se cobra nada en esta muestra. Puedes ver las opciones:</p>
+                <p><a href="#tarjeta">Tarjeta</a> · <a href="#paypal">PayPal</a> · <a href="#bizum">Bizum</a></p>
+                <p id="tarjeta">Tarjeta: Visa o Mastercard.</p>
+                <p id="paypal">PayPal: pago con tu cuenta.</p>
+                <p id="bizum">Bizum: pago desde tu banco.</p>
+                <a class="boton" href="index.html">Volver a la tienda</a>
+            </div>
+        </section>
+    </main>
+    <footer class="pie">
+        <p>Pokédex Oscura · Esta web es una muestra.</p>
+        <p><a href="index.html">Volver a la tienda</a></p>
+    </footer>
+</body>
+
+</html>

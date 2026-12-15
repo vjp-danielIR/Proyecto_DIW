@@ -1,138 +1,64 @@
 <!DOCTYPE html>
-<<<<<<< HEAD
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explora la colección de productos de tipo Fantasma de Pokédex Oscura.">
-    <title>Tipo Fantasma | Pokédex Oscura</title>
-    <link rel="stylesheet" href="css/estilo_index.css">
+    <title>Colección Fantasma | Pokédex Oscura</title>
+    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="css/categoria-fantasma.css">
 </head>
-<body class="tipo-fantasma">
+
+<body>
     <header class="cabecera">
         <a class="logo" href="index.html">Pokédex Oscura</a>
-        <nav class="menu" aria-label="Navegación principal">
-            <a href="index.html">Inicio</a>
-            <a href="index.html#categorias">Categorías</a>
-            <a href="#productos">Productos</a>
-        </nav>
-        <a class="enlace-cuenta" href="login.html">Iniciar sesión</a>
+        <input id="menu-movil" type="checkbox">
+        <label class="menu-boton" for="menu-movil"><span></span><span></span><span></span></label>
+        <nav class="menu"><a href="index.html">Inicio</a><a href="Categoria_Fantasma.html">Fantasma</a><a
+                href="Categoria_Fuego.html">Fuego</a><a href="Categoria_Hada.html">Hada</a><a
+                href="busqueda.html">Buscar</a><a href="login.html">Cuenta</a></nav>
+        <a class="boton-pedido" href="pedido.html">Mi pedido</a>
     </header>
-
     <main>
-        <section class="banner banner-categoria fantasma">
-            <div class="banner-texto">
-                <p class="subtitulo">COLECCIÓN FANTASMA</p>
-                <h1>Un poco de misterio nunca viene mal</h1>
-                <p>Figuras y detalles con un aire espectral para darle personalidad a tu colección.</p>
-                <a class="boton-principal" href="#productos">Ver productos</a>
+        <section class="portada">
+            <div>
+                <h1>Fantasma</h1>
+                <p>Gengar y Mimikyu: mis dos favoritos para la vitrina.</p><a class="boton" href="#productos">Ver
+                    figuras</a>
             </div>
-            <div class="banner-imagen" aria-hidden="true"><span>👻</span><span>✨</span></div>
+            <div class="imagen-portada"><img src="img/mimikyu.png" alt="Mimikyu"></div>
         </section>
-
-        <section id="productos">
-            <h2>Selección Fantasma</h2>
-            <p class="descripcion">Pequeños tesoros para los amantes de lo misterioso.</p>
-            <div class="productos">
-                <article class="producto fantasma">
-                    <div class="producto-imagen" aria-hidden="true">👻</div>
-                    <div class="producto-info">
-                        <span class="etiqueta fantasma-texto">FIGURA</span>
-                        <h3>Figura Gengar</h3>
-                        <p class="precio">24,99 €</p>
-                        <a class="boton-comprar" href="index.html#productos">Volver a destacados</a>
-                    </div>
-                </article>
-                <article class="producto fantasma">
-                    <div class="producto-imagen" aria-hidden="true">🕯️</div>
-                    <div class="producto-info">
-                        <span class="etiqueta fantasma-texto">DECORACIÓN</span>
-                        <h3>Vela de colección</h3>
-                        <p class="precio">14,50 €</p>
-                        <a class="boton-comprar" href="index.html#productos">Volver a destacados</a>
-                    </div>
-                </article>
-                <article class="producto fantasma">
-                    <div class="producto-imagen" aria-hidden="true">🌌</div>
-                    <div class="producto-info">
-                        <span class="etiqueta fantasma-texto">ACCESORIO</span>
-                        <h3>Llavero espectral</h3>
-                        <p class="precio">8,99 €</p>
-                        <a class="boton-comprar" href="index.html#productos">Volver a destacados</a>
-=======
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tipo Fantasma | Pokédex Oscura</title>
-    <link rel="stylesheet" href="css/estilo_categoria_fantasma.css">
-</head>
-<body class="tipo-fantasma">
-    <header class="cabecera">
-        <a href="index.html" class="logo">Pokédex Oscura</a>
-        <nav class="menu" aria-label="Navegación principal">
-            <a href="index.html">Inicio</a>
-            <a href="Categoria_Siniestro.html">Siniestro</a>
-            <a href="Categoria_Hada.html">Hada</a>
-            <a href="busqueda.html">Buscar</a>
-        </nav>
-        <a class="boton-carrito" href="pedido.html">Mi pedido</a>
-    </header>
-
-    <main>
-        <section class="banner">
-            <div class="banner-texto">
-                <p class="subtitulo">COLECCIÓN POR TIPO</p>
-                <h1>Pokémon Fantasma</h1>
-                <p>Sobres y figuras para quienes coleccionan Pokémon de tipo Fantasma.</p>
-                <a class="boton-principal" href="#productos">Ver colección</a>
-            </div>
-            <div class="banner-imagen">Colección Fantasma</div>
-        </section>
-
         <section class="seccion" id="productos">
-            <h2>Sobres y figuras Fantasma</h2>
-            <p class="descripcion">Productos inspirados en Gengar, Mimikyu y otros Pokémon.</p>
-            <div class="productos">
-                <article class="producto">
-                    <div class="producto-imagen">Gengar</div>
-                    <div class="producto-info">
-                        <span class="etiqueta">Figura</span>
+            <h2>Figuras Fantasma</h2>
+            <div class="rejilla">
+                <article class="tarjeta">
+                    <div class="imagen-producto"></div>
+                    <div class="info-producto">
                         <h3>Figura Gengar</h3>
-                        <p class="precio">24,99 €</p>
-                        <a class="boton-comprar" href="producto.html">Ver producto</a>
+                        <p class="precio">24,99 €</p><a class="boton" href="producto.html">Ver detalles</a>
                     </div>
                 </article>
-                <article class="producto">
-                    <div class="producto-imagen">Sobre de cartas</div>
-                    <div class="producto-info">
-                        <span class="etiqueta">Sobre de cartas</span>
-                        <h3>Sobre Noche Espectral</h3>
-                        <p class="precio">5,50 €</p>
-                        <a class="boton-comprar" href="pedido.html">Añadir al pedido</a>
-                    </div>
-                </article>
-                <article class="producto">
-                    <div class="producto-imagen">Mimikyu</div>
-                    <div class="producto-info">
-                        <span class="etiqueta">Figura</span>
+                <article class="tarjeta">
+                    <div class="imagen-producto"></div>
+                    <div class="info-producto">
                         <h3>Figura Mimikyu</h3>
                         <p class="precio">18,99 €</p>
-                        <a class="boton-comprar" href="pedido.html">Añadir al pedido</a>
->>>>>>> d0973b4984ec2f9ebeb05bc9809df9b1d48fac8f
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <div class="imagen-producto"></div>
+                    <div class="info-producto">
+                        <h3>Mini figuras Fantasma</h3>
+                        <p class="precio">16,50 €</p>
                     </div>
                 </article>
             </div>
         </section>
     </main>
-
-    <footer class="footer">
-<<<<<<< HEAD
-        <p>Pokédex Oscura · 2026</p>
+    <footer class="pie">
+        <p>Pokédex Oscura · Esta web es una muestra.</p>
         <p><a href="index.html">Volver al inicio</a></p>
-=======
-        <p>Pokédex Oscura · <a href="index.html">Volver al inicio</a></p>
->>>>>>> d0973b4984ec2f9ebeb05bc9809df9b1d48fac8f
     </footer>
 </body>
+
 </html>

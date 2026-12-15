@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear cuenta | Pokédex Oscura</title>
+    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="css/registro.css">
+</head>
+
+<body>
+    <header class="cabecera">
+        <a class="logo" href="index.html">Pokédex Oscura</a>
+        <input id="menu-movil" type="checkbox">
+        <label class="menu-boton" for="menu-movil"><span></span><span></span><span></span></label>
+        <nav class="menu"><a href="index.html">Inicio</a><a href="Categoria_Fantasma.html">Fantasma</a><a
+                href="Categoria_Fuego.html">Fuego</a><a href="Categoria_Hada.html">Hada</a><a
+                href="busqueda.html">Buscar</a><a href="login.html">Iniciar sesión</a></nav>
+        <a class="boton-pedido" href="pedido.html">Mi pedido</a>
+    </header>
+    <main>
+        <section class="panel formulario-cuenta">
+            <h1>Crea tu cuenta</h1>
+            <p>Rellena estos datos para empezar.</p>
+            <form class="formulario" method="post">
+                <label for="nombre">Nombre</label><input id="nombre" name="nombre" required>
+                <label for="correo">Correo electrónico</label><input id="correo" name="correo" type="email" required>
+                <label for="contrasena">Contraseña (mínimo 8 caracteres)</label><input id="contrasena" name="contrasena"
+                    type="password" minlength="8" required>
+                <button type="submit">Crear cuenta</button>
+            </form>
+            <p>¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a>.</p>
+            <p>Es una muestra; no se guardan datos.</p>
+        </section>
+    </main>
+    <footer class="pie">
+        <p>Pokédex Oscura · Esta web es una muestra.</p>
+        <p><a href="index.html">Volver a la tienda</a></p>
+    </footer>
+</body>
+
+</html>
