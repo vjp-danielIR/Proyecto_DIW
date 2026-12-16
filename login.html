@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Iniciar sesión | Pokédex Oscura</title>
-    <link rel="stylesheet" href="css/site.css">
-    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/login-registro.css">
 </head>
-<body>
+<body class="pagina-login">
     <header class="cabecera">
         <a class="logo" href="index.html">Pokédex Oscura</a>
         <nav class="menu" aria-label="Navegación principal">
@@ -15,30 +15,29 @@
             <a href="Categoria_Fantasma.html">Fantasma</a>
             <a href="Categoria_Fuego.html">Fuego</a>
             <a href="Categoria_Hada.html">Hada</a>
-            <a href="busqueda.html">Buscar</a>
+            <a href="index.html#productos">Buscar</a>
             <a href="registro.html">Crear cuenta</a>
         </nav>
         <a class="boton-pedido" href="pedido.html">Mi pedido</a>
     </header>
 
     <main>
-        <section class="panel formulario-cuenta">
+        <section id="login" class="panel formulario-cuenta">
             <h1>Inicia sesión</h1>
             <p>Entra con tu correo y contraseña.</p>
             <form class="formulario" method="post">
-                <label for="correo">Correo electrónico</label>
-                <input id="correo" name="correo" type="email" required>
-                <label for="contrasena">Contraseña</label>
-                <input id="contrasena" name="contrasena" type="password" required>
+                <label for="correo-login">Correo electrónico</label>
+                <input id="correo-login" name="correo" type="email" required>
+                <label for="contrasena-login">Contraseña</label>
+                <input id="contrasena-login" name="contrasena" type="password" required>
                 <button type="submit">Entrar</button>
             </form>
             <p>¿No tienes cuenta? <a href="registro.html">Regístrate</a>.</p>
-            <p>Es una muestra; no se guardan datos.</p>
         </section>
+
     </main>
 
     <footer class="pie">
-        <p>Pokédex Oscura · Esta web es una muestra.</p>
         <p><a href="index.html">Volver a la tienda</a></p>
     </footer>
 </body>

@@ -1,13 +1,15 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Colección Fantasma</title>
-    <link rel="stylesheet" href="css/site.css">
-    <link rel="stylesheet" href="css/categoria-fantasma.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/categorias.css">
 </head>
-<body>
+
+<body class="categoria-fantasma">
     <header class="cabecera">
         <a class="logo" href="index.html">Pokédex Oscura</a>
         <nav class="menu" aria-label="Navegación principal">
@@ -15,7 +17,7 @@
             <a href="Categoria_Fantasma.html">Fantasma</a>
             <a href="Categoria_Fuego.html">Fuego</a>
             <a href="Categoria_Hada.html">Hada</a>
-            <a href="busqueda.html">Buscar</a>
+            <a href="index.html#productos">Buscar</a>
             <a href="login.html">Cuenta</a>
         </nav>
         <a class="boton-pedido" href="pedido.html">Mi pedido</a>
@@ -29,14 +31,14 @@
                 <a class="boton" href="#productos">Ver figuras</a>
             </div>
             <div class="imagen-portada">
-                <img src="img/mimikyu.png" alt="Figura Mimikyu">
+                <img class="pixel-art" src="img/mimikyu.png" alt="Figura Mimikyu">
             </div>
         </section>
 
         <section id="productos">
             <h2>Productos de tipo Fantasma</h2>
             <div class="rejilla">
-                <article class="tarjeta">
+                <article id="producto-gengar" class="tarjeta">
                     <div class="imagen-producto">
                         <img src="img/producto-fantasma-evolucionesGengar.jpg" alt="Figura de Gengar y sus evoluciones">
                     </div>
@@ -46,7 +48,7 @@
                         <p>Colección de figuras inspirada en las evoluciones de Gengar.</p>
                     </div>
                 </article>
-                <article class="tarjeta">
+                <article id="producto-mimikyu" class="tarjeta">
                     <div class="imagen-producto">
                         <img src="img/producto-fantasma-little.jpg" alt="Figura de Mimikyu de colección">
                     </div>
@@ -56,7 +58,7 @@
                         <p>Mini figura con su característico disfraz.</p>
                     </div>
                 </article>
-                <article class="tarjeta">
+                <article id="producto-mimikyu-pop" class="tarjeta">
                     <div class="imagen-producto">
                         <img src="img/producto-fantasma-mimikyu.jpg" alt="Figura Pop de Mimikyu">
                     </div>
@@ -74,4 +76,5 @@
         <p><a href="index.html">Volver al inicio</a></p>
     </footer>
 </body>
+
 </html>
