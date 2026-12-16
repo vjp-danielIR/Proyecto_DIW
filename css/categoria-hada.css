@@ -1,0 +1,37 @@
+body.categoria-hada {
+    background: rgb(30, 23, 33);
+}
+
+body.categoria-hada .cabecera,
+body.categoria-hada .pie {
+    background: rgb(42, 32, 46);
+}
+
+body.categoria-hada .portada,
+body.categoria-hada .tarjeta {
+    border-color: rgb(83, 69, 87);
+}
+
+body.categoria-hada .portada {
+    background: rgb(50, 39, 51);
+    border-left: 4px solid rgb(177, 139, 176);
+}
+
+body.categoria-hada .tarjeta {
+    border-top: 3px solid rgb(177, 139, 176);
+}
+
+body.categoria-hada .imagen-producto {
+    background: rgb(37, 31, 42);
+}
+
+body.categoria-hada h1,
+body.categoria-hada h2,
+body.categoria-hada .precio {
+    color: rgb(222, 181, 216);
+}
+
+body.categoria-hada .boton {
+    background: rgb(177, 139, 176);
+    color: rgb(36, 29, 40);
+}

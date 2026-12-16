@@ -1,15 +1,18 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pokédex Oscura</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <title>Figuras Pokemon</title>
     <link rel="stylesheet" href="css/index.css">
 </head>
+
 <body>
     <header class="cabecera">
-        <a class="logo" href="index.html">Pokédex Oscura</a>
-        <nav class="menu" aria-label="Navegación principal">
+        <a class="logo" href="index.html">Figuras Pokemon</a>
+        <nav class="menu" aria-label="Navegacion principal">
             <a href="index.html">Inicio</a>
             <a href="Categoria_Fantasma.html">Fantasma</a>
             <a href="Categoria_Fuego.html">Fuego</a>
@@ -23,8 +26,8 @@
     <main>
         <section class="portada">
             <div>
-                <h1>Encuentra tu próxima figura Pokémon</h1>
-                <p>Figuras de Fantasma, Fuego y Hada para tu colección.</p>
+                <h1>Encuentra tu proxima figura Pokemon</h1>
+                <p>Figuras de tipo fantasma fuego y hada para tu coleccion</p>
                 <a class="boton" href="#productos">Ver productos</a>
             </div>
             <div class="imagen-portada">
@@ -33,25 +36,22 @@
         </section>
 
         <section id="categorias">
-            <h2>Categorías</h2>
+            <h2>Categorias</h2>
             <div class="rejilla">
                 <a class="categoria" href="Categoria_Fantasma.html">
                     <h3>Fantasma</h3>
-                    <p>Mimikyu y más.</p>
                     <div class="pokemon-categoria">
                         <img src="img/mimikyu.png" alt="Sprite retro de Mimikyu">
                     </div>
                 </a>
                 <a class="categoria" href="Categoria_Fuego.html">
                     <h3>Fuego</h3>
-                    <p>Moltres y más.</p>
                     <div class="pokemon-categoria">
                         <img src="img/producto-fuego-moltres.png" alt="Sprite retro de Moltres">
                     </div>
                 </a>
                 <a class="categoria" href="Categoria_Hada.html">
                     <h3>Hada</h3>
-                    <p>Sylveon y más.</p>
                     <div class="pokemon-categoria">
                         <img src="img/sylveon.png" alt="Sprite retro de Sylveon">
                     </div>
@@ -63,11 +63,10 @@
             <h2>Productos</h2>
             <div class="formulario">
                 <label for="busqueda-productos">Buscar producto</label>
-                <input id="busqueda-productos" type="search"
-                    placeholder="Gengar, Charizard o Sylveon" maxlength="60">
+                <input id="busqueda-productos" type="search" placeholder="Gengar Charizard o Sylveon" maxlength="60">
                 <button type="button">Buscar</button>
             </div>
-            <p>Catálogo de las colecciones Fantasma, Fuego y Hada.</p>
+            <p>Resultados para Gengar y productos relacionados</p>
             <div class="rejilla">
                 <article class="tarjeta">
                     <div class="imagen-producto">
@@ -76,29 +75,29 @@
                     <div class="info-producto">
                         <h3>Evoluciones de Gengar</h3>
                         <p class="precio">24,99 €</p>
-                        <p>Colección de figuras inspirada en las evoluciones de Gengar.</p>
-                        <a class="boton" href="Categoria_Fantasma.html#producto-gengar">Ver producto</a>
+                        <p>Una coleccion con las evoluciones de Gengar</p>
+                        <a class="boton" href="producto.html">Ver producto</a>
                     </div>
                 </article>
-                <article class="tarjeta">
+                <article id="producto-mimikyu" class="tarjeta">
                     <div class="imagen-producto">
-                        <img src="img/producto-fantasma-little.jpg" alt="Figura de Mimikyu de colección">
+                        <img src="img/producto-fantasma-little.jpg" alt="Figura de Mimikyu de coleccion">
                     </div>
                     <div class="info-producto">
-                        <h3>Mimikyu: Disfraz Misterioso</h3>
+                        <h3>Mimikyu disfraz misterioso</h3>
                         <p class="precio">18,99 €</p>
-                        <p>Mini figura con su característico disfraz.</p>
+                        <p>Mimikyu con su disfraz de siempre</p>
                         <a class="boton" href="Categoria_Fantasma.html#producto-mimikyu">Ver producto</a>
                     </div>
                 </article>
-                <article class="tarjeta">
+                <article id="producto-mimikyu-pop" class="tarjeta">
                     <div class="imagen-producto">
                         <img src="img/producto-fantasma-mimikyu.jpg" alt="Figura Pop de Mimikyu">
                     </div>
                     <div class="info-producto">
                         <h3>Mimikyu Pop</h3>
                         <p class="precio">16,50 €</p>
-                        <p>Figura Funko Pop de Mimikyu dentro de su caja.</p>
+                        <p>La version Pop de Mimikyu en su caja</p>
                         <a class="boton" href="Categoria_Fantasma.html#producto-mimikyu-pop">Ver producto</a>
                     </div>
                 </article>
@@ -107,9 +106,9 @@
                         <img src="img/producto-fuego-charizar.jpg" alt="Figura de Charizard">
                     </div>
                     <div class="info-producto">
-                        <h3>Charizard: Llama Legendaria</h3>
+                        <h3>Charizard llama legendaria</h3>
                         <p class="precio">22,90 €</p>
-                        <p>Figura de colección de Charizard rodeada de llamas.</p>
+                        <p>Charizard en medio de una llamarada</p>
                         <a class="boton" href="Categoria_Fuego.html#producto-charizard">Ver producto</a>
                     </div>
                 </article>
@@ -118,9 +117,9 @@
                         <img src="img/producto-fuego-dragonite.jpg" alt="Figura de Dragonite">
                     </div>
                     <div class="info-producto">
-                        <h3>Dragonite: Llamarada Azul</h3>
+                        <h3>Dragonite llamarada azul</h3>
                         <p class="precio">22,90 €</p>
-                        <p>Figura de Dragonite con un entorno de llamas.</p>
+                        <p>Dragonite con una gran llamarada</p>
                         <a class="boton" href="Categoria_Fuego.html#producto-dragonite">Ver producto</a>
                     </div>
                 </article>
@@ -129,9 +128,9 @@
                         <img src="img/producto-fuego-flareon.jpg" alt="Figura de Flareon">
                     </div>
                     <div class="info-producto">
-                        <h3>Flareon: Cola de Brasa</h3>
+                        <h3>Flareon cola de brasa</h3>
                         <p class="precio">16,50 €</p>
-                        <p>Figura de Flareon rodeada de llamas rojas.</p>
+                        <p>Flareon rodeado de fuego</p>
                         <a class="boton" href="Categoria_Fuego.html#producto-flareon">Ver producto</a>
                     </div>
                 </article>
@@ -140,9 +139,9 @@
                         <img src="img/producto-hada-ceruledge.jpg" alt="Figura de Ceruledge">
                     </div>
                     <div class="info-producto">
-                        <h3>Ceruledge: Espada Carmesí</h3>
+                        <h3>Ceruledge espada carmesi</h3>
                         <p class="precio">19,99 €</p>
-                        <p>Figura de Ceruledge con su espada espectral.</p>
+                        <p>Ceruledge con sus espadas de fuego</p>
                         <a class="boton" href="Categoria_Hada.html#producto-ceruledge">Ver producto</a>
                     </div>
                 </article>
@@ -151,9 +150,9 @@
                         <img src="img/producto-hada-gardevoir.jpg" alt="Figura de Gardevoir">
                     </div>
                     <div class="info-producto">
-                        <h3>Gardevoir: Aura Estelar</h3>
+                        <h3>Gardevoir aura estelar</h3>
                         <p class="precio">15,75 €</p>
-                        <p>Figura de Gardevoir en una pose elegante.</p>
+                        <p>Gardevoir en una pose elegante</p>
                         <a class="boton" href="Categoria_Hada.html#producto-gardevoir">Ver producto</a>
                     </div>
                 </article>
@@ -162,9 +161,9 @@
                         <img src="img/producto-hada-sylveon.jpg" alt="Figura de Sylveon">
                     </div>
                     <div class="info-producto">
-                        <h3>Sylveon: Lazos de Aurora</h3>
+                        <h3>Sylveon lazos de aurora</h3>
                         <p class="precio">14,50 €</p>
-                        <p>Figura de Sylveon con lazo rosa y detalle azul.</p>
+                        <p>Sylveon con sus lazos rosas y azules</p>
                         <a class="boton" href="Categoria_Hada.html#producto-sylveon">Ver producto</a>
                     </div>
                 </article>
@@ -173,7 +172,10 @@
     </main>
 
     <footer class="pie">
+        <img class="banner-pie" src="img/Banner-arriba.jpg" alt="Logo Pokemon con Pokeballs">
         <p><a href="registro.html">Crear cuenta</a></p>
+        <p>Web hecha por Daniel Iglesias Ramos 2ºDaw</p>
     </footer>
 </body>
+
 </html>

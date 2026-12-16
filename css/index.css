@@ -308,6 +308,13 @@ button {
     text-align: center;
 }
 
+.banner-pie {
+    display: block;
+    width: 480px;
+    height: auto;
+    margin: 0 auto 16px;
+}
+
 @media (max-width: 760px) {
     .cabecera {
         flex-wrap: wrap;
@@ -316,6 +323,10 @@ button {
     .menu {
         flex: 1 1 320px;
         margin-left: 0;
+    }
+
+    .banner-pie {
+        width: 400px;
     }
 
     .portada,
@@ -329,6 +340,10 @@ button {
 @media (max-width: 600px) {
     .cabecera {
         padding: 12px 20px;
+    }
+
+    .banner-pie {
+        width: 280px;
     }
 
     .imagen-portada img {

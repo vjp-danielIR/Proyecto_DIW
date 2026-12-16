@@ -1,0 +1,37 @@
+body.categoria-fuego {
+    background: rgb(30, 24, 22);
+}
+
+body.categoria-fuego .cabecera,
+body.categoria-fuego .pie {
+    background: rgb(43, 32, 28);
+}
+
+body.categoria-fuego .portada,
+body.categoria-fuego .tarjeta {
+    border-color: rgb(83, 62, 54);
+}
+
+body.categoria-fuego .portada {
+    background: rgb(52, 38, 34);
+    border-left: 4px solid rgb(197, 126, 77);
+}
+
+body.categoria-fuego .tarjeta {
+    border-top: 3px solid rgb(197, 126, 77);
+}
+
+body.categoria-fuego .imagen-producto {
+    background: rgb(35, 28, 28);
+}
+
+body.categoria-fuego h1,
+body.categoria-fuego h2,
+body.categoria-fuego .precio {
+    color: rgb(226, 164, 119);
+}
+
+body.categoria-fuego .boton {
+    background: rgb(176, 117, 78);
+    color: rgb(38, 28, 25);
+}

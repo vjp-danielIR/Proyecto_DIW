@@ -1,0 +1,12 @@
+body.categoria-fantasma {
+    background: rgb(25, 21, 38);
+}
+
+body.categoria-fantasma .cabecera,
+body.categoria-fantasma .pie {
+    background: rgb(38, 31, 55);
+}
+
+body.categoria-fantasma .portada {
+    background: rgb(36, 26, 54);
+}

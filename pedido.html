@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi pedido | Pokédex Oscura</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <title>Mi pedido | Figuras Pokemon</title>
     <link rel="stylesheet" href="css/index.css">
 </head>
 <body>
     <header class="cabecera">
-        <a class="logo" href="index.html">Pokédex Oscura</a>
-        <nav class="menu" aria-label="Navegación principal">
+        <a class="logo" href="index.html">Figuras Pokemon</a>
+        <nav class="menu" >
             <a href="index.html">Inicio</a>
             <a href="Categoria_Fantasma.html">Fantasma</a>
             <a href="Categoria_Fuego.html">Fuego</a>
@@ -21,36 +22,47 @@
     </header>
 
     <main>
-        <section class="intro">
+        <section>
             <h1>Mi pedido</h1>
         </section>
 
         <section class="pedido">
             <div class="panel">
-                <h2>Tu selección</h2>
+                <h2>Tu seleccion</h2>
                 <div class="articulo-pedido">
                     <div class="imagen-pedido">
-                        <img src="img/gengar.png" alt="Figura Gengar">
+                        <img src="img/producto-fantasma-evolucionesGengar.jpg" alt="Figura de Gengar">
                     </div>
                     <div>
-                        <strong>Figura Gengar</strong>
-                        <p>Figura Fantasma · 12 cm</p>
+                        <strong>Evoluciones de Gengar</strong>
+                        <p>Figura fantasma de 12 cm</p>
                         <p class="precio">24,99 €</p>
+                    </div>
+                    <span>1 unidad</span>
+                </div>
+                <div class="articulo-pedido">
+                    <div class="imagen-pedido">
+                        <img src="img/producto-fuego-charizar.jpg" alt="Figura de Charizard">
+                    </div>
+                    <div>
+                        <strong>Charizard llama legendaria</strong>
+                        <p>Figura de tipo fuego</p>
+                        <p class="precio">22,90 €</p>
                     </div>
                     <span>1 unidad</span>
                 </div>
                 <div class="total">
                     <span>Total</span>
-                    <span>24,99 €</span>
+                    <span>47,89 €</span>
                 </div>
             </div>
 
             <div class="panel">
                 <h2>Forma de pago</h2>
-                <div class="opciones-pago">
-                    <a class="boton-pago tarjeta" href="#tarjeta">Tarjeta</a>
-                    <a class="boton-pago paypal" href="#paypal">PayPal</a>
-                    <a class="boton-pago bizum" href="#bizum">Bizum</a>
+                <div id="opciones-pago" class="opciones-pago">
+                    <a class="boton-pago tarjeta" href="#opciones-pago">Tarjeta</a>
+                    <a class="boton-pago paypal" href="#opciones-pago">PayPal</a>
+                    <a class="boton-pago bizum" href="#opciones-pago">Bizum</a>
                 </div>
                 <a class="boton" href="index.html">Volver a la tienda</a>
             </div>
@@ -58,7 +70,8 @@
     </main>
 
     <footer class="pie">
-        <p><a href="index.html">Volver a la tienda</a></p>
+        <img class="banner-pie" src="img/Banner-arriba.jpg" alt="Logo Pokemon con Pokeballs">
+        <p>Web hecha por Daniel Iglesias Ramos 2ºDaw</p>
     </footer>
 </body>
 </html>

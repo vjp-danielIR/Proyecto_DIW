@@ -3,20 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Crear cuenta | Pokédex Oscura</title>
-    <link rel="stylesheet" href="css/index.css">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <title>Crear cuenta | Figuras Pokemon</title>
     <link rel="stylesheet" href="css/login-registro.css">
 </head>
 <body class="pagina-registro">
     <header class="cabecera">
-        <a class="logo" href="index.html">Pokédex Oscura</a>
-        <nav class="menu" aria-label="Navegación principal">
+        <a class="logo" href="index.html">Figuras Pokemon</a>
+        <nav class="menu" aria-label="Navegacion principal">
             <a href="index.html">Inicio</a>
             <a href="Categoria_Fantasma.html">Fantasma</a>
             <a href="Categoria_Fuego.html">Fuego</a>
             <a href="Categoria_Hada.html">Hada</a>
             <a href="index.html#productos">Buscar</a>
-            <a href="login.html">Iniciar sesión</a>
+            <a href="login.html">Iniciar sesion</a>
         </nav>
         <a class="boton-pedido" href="pedido.html">Mi pedido</a>
     </header>
@@ -24,21 +24,22 @@
     <main>
         <section class="panel formulario-cuenta">
             <h1>Crea tu cuenta</h1>
-            <p>Rellena estos datos para empezar.</p>
+            <p>Dejanos tus datos y crea tu cuenta</p>
             <form class="formulario" method="post">
                 <label for="nombre">Nombre</label>
                 <input id="nombre" name="nombre" required>
-                <label for="correo">Correo electrónico</label>
+                <label for="correo">Correo electronico</label>
                 <input id="correo" name="correo" type="email" required>
-                <label for="contrasena">Contraseña (mínimo 8 caracteres)</label>
+                <label for="contrasena">Contrasena de al menos 8 caracteres</label>
                 <input id="contrasena" name="contrasena" type="password" minlength="8" required>
                 <button type="submit">Crear cuenta</button>
             </form>
-            <p>¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a>.</p>
+            <p>Si ya tienes cuenta puedes <a href="login.html">iniciar sesion</a></p>
         </section>
     </main>
 
     <footer class="pie">
+        <img class="banner-pie" src="img/Banner-arriba.jpg" alt="Logo Pokemon con Pokeballs">
         <p><a href="index.html">Volver a la tienda</a></p>
     </footer>
 </body>
