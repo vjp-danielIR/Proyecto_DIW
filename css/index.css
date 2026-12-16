@@ -186,12 +186,24 @@ button {
 .pokemon-categoria {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
+    align-items: center;
     gap: 8px;
     margin-top: 12px;
 }
 
+.pokemon-categoria p {
+    margin: 0;
+}
+
 .categoria {
+    display: block;
     min-height: 220px;
+    color: rgb(245, 242, 251);
+    text-decoration: none;
+}
+
+.categoria .boton {
+    margin-top: 16px;
 }
 
 .pokemon-categoria img {

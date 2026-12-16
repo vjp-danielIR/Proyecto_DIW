@@ -115,10 +115,6 @@ main {
     object-fit: contain;
 }
 
-.pixel-art {
-    image-rendering: pixelated;
-}
-
 .rejilla {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
