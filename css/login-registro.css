@@ -29,10 +29,18 @@ p {
 }
 
 .logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
     color: rgb(245, 242, 251);
     font-size: 20px;
-    font-weight: bold;
     text-decoration: none;
+}
+
+.logo img {
+    width: 64px;
+    height: 64px;
+    max-width: 100%;
 }
 
 .menu {
@@ -49,7 +57,6 @@ p {
     background: rgb(48, 43, 66);
     color: rgb(228, 222, 244);
     font-size: 14px;
-    font-weight: bold;
     text-decoration: none;
 }
 
@@ -60,12 +67,10 @@ p {
 }
 
 .boton-pedido {
-    display: inline-block;
     padding: 8px 14px;
     border-radius: 6px;
     background: rgb(188, 163, 245);
     color: rgb(33, 26, 51);
-    font-weight: bold;
     text-align: center;
     text-decoration: none;
 }
@@ -96,11 +101,7 @@ main {
     display: grid;
 }
 
-label,
-input,
-button {
-    font: inherit;
-}
+
 
 input,
 button {
@@ -119,22 +120,20 @@ button {
     border: 0;
     background: rgb(188, 163, 245);
     color: rgb(33, 26, 51);
-    font-weight: bold;
     cursor: pointer;
 }
 
 .pie {
-    padding: 20px;
-    border-top: 1px solid rgb(73, 67, 93);
-    background: rgb(36, 33, 53);
-    text-align: center;
+    padding: 0;
+    border: 0;
 }
 
 .banner-pie {
     display: block;
-    width: 480px;
+    width: 300px;
+    max-width: 100%;
     height: auto;
-    margin: 0 auto 16px;
+    margin: 0 auto;
 }
 
 @media (max-width: 760px) {
@@ -147,9 +146,6 @@ button {
         margin-left: 0;
     }
 
-    .banner-pie {
-        width: 400px;
-    }
 }
 
 @media (max-width: 600px) {
@@ -157,7 +153,4 @@ button {
         padding: 12px 20px;
     }
 
-    .banner-pie {
-        width: 280px;
-    }
 }

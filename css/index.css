@@ -31,10 +31,20 @@ p {
 }
 
 .logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
     color: rgb(245, 242, 251);
     font-size: 20px;
     font-weight: bold;
     text-decoration: none;
+}
+
+.logo img {
+    width: 64px;
+    height: 64px;
+    max-width: 100%;
+    object-fit: contain;
 }
 
 .menu {
@@ -101,12 +111,9 @@ main {
 .imagen-portada img {
     height: 260px;
     max-width: 480px;
-    object-fit: contain;
 }
 
-.pixel-art {
-    image-rendering: pixelated;
-}
+
 
 .rejilla {
     display: grid;
@@ -130,7 +137,6 @@ main {
 .imagen-producto {
     display: grid;
     height: 200px;
-    place-items: center;
     background: rgb(29, 25, 43);
 }
 
@@ -155,11 +161,7 @@ main {
     display: grid;
 }
 
-label,
-input,
-button {
-    font: inherit;
-}
+
 
 input,
 button {
@@ -178,7 +180,6 @@ button {
     border: 0;
     background: rgb(188, 163, 245);
     color: rgb(33, 26, 51);
-    font-weight: bold;
     cursor: pointer;
 }
 
@@ -198,7 +199,6 @@ button {
     height: 86px;
     border-radius: 6px;
     background: rgb(29, 25, 43);
-    object-fit: contain;
 }
 
 .pedido,
@@ -231,7 +231,6 @@ button {
 .imagen-pedido img {
     max-width: 80px;
     height: 80px;
-    object-fit: contain;
 }
 
 .articulo-pedido p {
@@ -263,10 +262,6 @@ button {
     text-decoration: none;
 }
 
-.boton-pago:hover,
-.boton-pago:focus-visible {
-    filter: brightness(1.15);
-}
 
 .boton-pago.tarjeta {
     background: rgb(89, 69, 165);
@@ -283,8 +278,6 @@ button {
 .arte-detalle {
     display: grid;
     min-height: 360px;
-    place-items: center;
-    overflow: hidden;
     border: 1px solid rgb(73, 67, 93);
     border-radius: 12px;
     background: rgb(29, 25, 43);
@@ -293,7 +286,6 @@ button {
 .arte-detalle img {
     max-width: 320px;
     height: 360px;
-    object-fit: contain;
 }
 
 .caracteristicas {
@@ -302,17 +294,16 @@ button {
 }
 
 .pie {
-    padding: 20px;
-    border-top: 1px solid rgb(73, 67, 93);
-    background: rgb(36, 33, 53);
-    text-align: center;
+    padding: 0;
+    border: 0;
 }
 
 .banner-pie {
     display: block;
-    width: 480px;
+    width: 300px;
+    max-width: 100%;
     height: auto;
-    margin: 0 auto 16px;
+    margin: 0 auto;
 }
 
 @media (max-width: 760px) {
@@ -323,10 +314,6 @@ button {
     .menu {
         flex: 1 1 320px;
         margin-left: 0;
-    }
-
-    .banner-pie {
-        width: 400px;
     }
 
     .portada,
@@ -340,10 +327,6 @@ button {
 @media (max-width: 600px) {
     .cabecera {
         padding: 12px 20px;
-    }
-
-    .banner-pie {
-        width: 280px;
     }
 
     .imagen-portada img {
