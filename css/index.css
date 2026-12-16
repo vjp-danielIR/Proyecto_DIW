@@ -1,3 +1,18 @@
 .categoria {
-    min-height: 180px;
+    min-height: 220px;
+}
+
+.pokemon-categoria {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.pokemon-categoria img {
+    width: calc((100% - 8px) / 2);
+    height: 86px;
+    border-radius: 6px;
+    background: #1d192b;
+    object-fit: contain;
+    image-rendering: pixelated;
 }
