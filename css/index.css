@@ -136,12 +136,15 @@ main {
 
 .imagen-producto {
     display: grid;
+    width: 100%;
     height: 200px;
+    place-items: center;
+    overflow: hidden;
     background: rgb(29, 25, 43);
 }
 
 .imagen-producto img {
-    max-width: 320px;
+    width: 100%;
     height: 200px;
     object-fit: contain;
 }
