@@ -4,19 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="img/favicon.png">
-    <title>Crear cuenta | Figuras Pokemon</title>
+    <title>Crear cuenta | Figuras Pokémon</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="css/login-registro.css">
 </head>
 <body class="pagina-registro">
     <header class="cabecera">
-        <a class="logo" href="index.html"><img src="img/logo.png" alt="">Figuras Pokemon</a>
+        <a class="logo" href="index.html"><img src="img/logo.png" alt="">Figuras Pokémon</a>
         <nav class="menu">
             <a href="index.html">Inicio</a>
             <a href="Categoria_Fantasma.html">Fantasma</a>
             <a href="Categoria_Fuego.html">Fuego</a>
             <a href="Categoria_Hada.html">Hada</a>
             <a href="index.html#productos">Buscar</a>
-            <a href="login.html">Iniciar sesion</a>
+            <a href="login.html">Iniciar sesión</a>
         </nav>
         <a class="boton-pedido" href="pedido.html">Mi pedido</a>
     </header>
@@ -24,22 +25,37 @@
     <main>
         <section class="panel formulario-cuenta">
             <h1>Crea tu cuenta</h1>
-            <p>Dejanos tus datos y crea tu cuenta</p>
+            <p>Déjanos tus datos y crea tu cuenta</p>
             <form class="formulario" method="post">
                 <label for="nombre">Nombre</label>
                 <input id="nombre" name="nombre" required>
-                <label for="correo">Correo electronico</label>
+                <label for="correo">Correo electrónico</label>
                 <input id="correo" name="correo" type="email" required>
-                <label for="contrasena">Contrasena de al menos 8 caracteres</label>
+                <label for="contrasena">Contraseña de al menos 8 caracteres</label>
                 <input id="contrasena" name="contrasena" type="password" minlength="8" required>
                 <button type="submit">Crear cuenta</button>
             </form>
-            <p>Si ya tienes cuenta puedes <a href="login.html">iniciar sesion</a></p>
+            <p class="separador-social"><span>O regístrate con</span></p>
+            <div class="opciones-sociales" aria-label="Opciones de registro">
+                <button class="boton-social google" type="button">
+                    <i class="fa-brands fa-google" aria-hidden="true"></i>
+                    Google
+                </button>
+                <button class="boton-social github" type="button">
+                    <i class="fa-brands fa-github"></i>
+                    GitHub
+                </button>
+                <button class="boton-social facebook" type="button">
+                    <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                    Facebook
+                </button>
+            </div>
+            <p>Si ya tienes cuenta puedes <a href="login.html">iniciar sesión</a></p>
         </section>
     </main>
 
     <footer class="pie">
-        <img class="banner-pie" src="img/Banner-arriba.jpg" alt="Logo Pokemon con Pokeballs">
+        <img class="banner-pie" src="img/Banner-arriba.jpg" alt="Logo Pokémon con Poké Balls">
     </footer>
 </body>
 </html>

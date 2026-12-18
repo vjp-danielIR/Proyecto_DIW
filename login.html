@@ -4,12 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="img/favicon.png">
-    <title>Iniciar sesion | Figuras Pokemon</title>
+    <title>Iniciar sesión | Figuras Pokémon</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="css/login-registro.css">
 </head>
 <body>
     <header class="cabecera">
-        <a class="logo" href="index.html"><img src="img/logo.png" alt="">Figuras Pokemon</a>
+        <a class="logo" href="index.html"><img src="img/logo.png" alt="">Figuras Pokémon</a>
         <nav class="menu">
             <a href="index.html">Inicio</a>
             <a href="Categoria_Fantasma.html">Fantasma</a>
@@ -23,22 +24,37 @@
 
     <main>
         <section id="login" class="panel formulario-cuenta">
-            <h1>Inicia sesion</h1>
-            <p>Entra con tu correo y tu contrasena</p>
+            <h1>Inicia sesión</h1>
+            <p>Entra con tu correo y tu contraseña</p>
             <form class="formulario" method="post">
-                <label for="correo-login">Correo electronico</label>
+                <label for="correo-login">Correo electrónico</label>
                 <input id="correo-login" name="correo" type="email" required>
-                <label for="contrasena-login">Contrasena</label>
+                <label for="contrasena-login">Contraseña</label>
                 <input id="contrasena-login" name="contrasena" type="password" required>
                 <button type="submit">Entrar</button>
             </form>
-            <p>Si aun no tienes cuenta puedes <a href="registro.html">registrarte</a></p>
+            <p class="separador-social"><span>O inicia sesión con</span></p>
+            <div class="opciones-sociales" aria-label="Opciones de inicio de sesión">
+                <button class="boton-social google" type="button">
+                    <i class="fa-brands fa-google" aria-hidden="true"></i>
+                    Google
+                </button>
+                <button class="boton-social github" type="button">
+                    <i class="fa-brands fa-github"></i>
+                    GitHub
+                </button>
+                <button class="boton-social facebook" type="button">
+                    <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                    Facebook
+                </button>
+            </div>
+            <p>Si aún no tienes cuenta puedes <a href="registro.html">registrarte</a></p>
         </section>
 
     </main>
 
     <footer class="pie">
-        <img class="banner-pie" src="img/Banner-arriba.jpg" alt="Logo Pokemon con Pokeballs">
+        <img class="banner-pie" src="img/Banner-arriba.jpg" alt="Logo Pokémon con Poké Balls">
     </footer>
 </body>
 </html>
